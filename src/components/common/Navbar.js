@@ -23,7 +23,7 @@ export default function Navbar() {
             alt="Excellent Coaching Classes"
           />
           <span className="self-center text-[#941932] font-semibold whitespace-nowrap flex flex-col">
-            <h1 className="font-bold lg:text-2xl text-xl leading-none">EXCELLENT</h1>
+            <span className="block font-bold lg:text-2xl text-xl leading-none">EXCELLENT</span>
             <p className="text-xs lg:text-base leading-none mt-1">COACHING CLASSES DHARWAD</p>
           </span>
         </Link>

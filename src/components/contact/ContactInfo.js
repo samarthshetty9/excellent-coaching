@@ -21,9 +21,9 @@ export default function ContactInfo() {
 
                     {/* RIGHT: Contact Details */}
                     <div className="w-full lg:w-1/2">
-                        <h2 className="text-4xl sm:text-5xl font-bold text-black mb-6">
-                            Get In Touch With Us
-                        </h2>
+                        <p className="text-4xl sm:text-5xl font-bold text-black mb-6">
+                            Contact Excellent Coaching Classes, Dharwad
+                        </p>
 
                         {/* FIX 1: Reduced mb-10 to mb-6 to pull the list closer to this text */}
                         <p className="text-gray-800 text-lg mb-6 leading-relaxed">
@@ -73,3 +73,4 @@ export default function ContactInfo() {
         </div>
     )
 }
+

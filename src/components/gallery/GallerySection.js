@@ -2,19 +2,19 @@
 import { motion } from 'framer-motion';
 
 const galleryImages = [
-    { src: '/assets/gal1.jpg', alt: 'Gallery Image 1' },
-    { src: '/assets/gal2.jpg', alt: 'Gallery Image 2' },
-    { src: '/assets/gal3.jpg', alt: 'Gallery Image 3' },
-    { src: '/assets/gal4.jpg', alt: 'Gallery Image 4' },
-    { src: '/assets/gal5.jpg', alt: 'Gallery Image 5' },
-    { src: '/assets/gal6.jpg', alt: 'Gallery Image 6' },
-    { src: '/assets/gal7.jpg', alt: 'Gallery Image 7' },
-    { src: '/assets/gal8.jpg', alt: 'Gallery Image 8' },
-    { src: '/assets/gal9.jpg', alt: 'Gallery Image 9' },
-    { src: '/assets/gal10.jpg', alt: 'Gallery Image 10' },
-    { src: '/assets/gal11.jpg', alt: 'Gallery Image 11' },
-    { src: '/assets/gal12.jpg', alt: 'Gallery Image 12' },
-    { src: '/assets/gal13.png', alt: 'Gallery Image 13' },
+    { src: '/assets/webp/gal1.webp', alt: 'Gallery Image 1' },
+    { src: '/assets/webp/gal2 (3).webp', alt: 'Gallery Image 2' },
+    { src: '/assets/webp/gal3.webp', alt: 'Gallery Image 3' },
+    { src: '/assets/webp/gal4.webp', alt: 'Gallery Image 4' },
+    { src: '/assets/webp/gal5.webp', alt: 'Gallery Image 5' },
+    { src: '/assets/webp/gal6.webp', alt: 'Gallery Image 6' },
+    { src: '/assets/webp/gal7.webp', alt: 'Gallery Image 7' },
+    { src: '/assets/webp/gal8.webp', alt: 'Gallery Image 8' },
+    { src: '/assets/webp/gal9.webp', alt: 'Gallery Image 9' },
+    { src: '/assets/webp/gal10.webp', alt: 'Gallery Image 10' },
+    { src: '/assets/webp/gal11.webp', alt: 'Gallery Image 11' },
+    { src: '/assets/webp/gal12.webp', alt: 'Gallery Image 12' },
+    { src: '/assets/webp/gal13.webp', alt: 'Gallery Image 13' },
 ];
 
 export default function GallerySection() {
@@ -24,9 +24,6 @@ export default function GallerySection() {
 
                 {/* Header */}
                 <div className="text-center mb-16 relative">
-                    <h1 className="text-4xl font-bold text-[#941932] inline-block border-b-2 border-[#941932] pb-2">
-                        Gallery
-                    </h1>
                     {/* Decorative Plane (using img53.png if appropriate, or just leaving simple for now) */}
                     <img
                         src="/assets/img53.png"
@@ -64,3 +61,5 @@ export default function GallerySection() {
         </section>
     );
 }
+
+

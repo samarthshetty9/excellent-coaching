@@ -18,9 +18,9 @@ export default function ChairmanSection() {
                         src="/assets/chairman.f88627fc979b5645d232.png"
                         alt="Shree. BASAVARAJ KOULAGI"
                     />
-                    <h1 className="lg:ml-16 ml-16 my-3 font-semibold text-[#941932]">
+                    <h2 className="lg:ml-16 ml-16 my-3 font-semibold text-[#941932]">
                         Shree. BASAVARAJ KOULAGI
-                    </h1>
+                    </h2>
                     <p className="lg:ml-28 ml-28 font-semibold text-gray-600">Hon . Chairman</p>
                 </div>
 
@@ -32,9 +32,9 @@ export default function ChairmanSection() {
                     viewport={{ once: true }}
                     className="flex flex-col lg:ml-20 max-w-4xl"
                 >
-                    <h1 className="text-3xl font-semibold text-[#941932] underline lg:ml-0 ml-24 lg:mt-0 mt-4">
+                    <p className="text-3xl font-semibold text-[#941932] underline lg:ml-0 ml-24 lg:mt-0 mt-4">
                         Chairman
-                    </h1>
+                    </p>
 
                     <p className="text-xl font-semibold my-4 text-black">
                         Success in Excellent Education is no accident. It is hard work, perseverance, learning, studying, sacrifice, and most of all, love of what you are doing or learning to do.

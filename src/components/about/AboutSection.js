@@ -31,13 +31,16 @@ export default function AboutSection() {
                             <span className="border-b-2 border-[#941932]">About Us</span>
                         </p>
 
-                        <h1
+                        <p className="max-w-2xl mb-2 text-xl font-bold uppercase tracking-wide text-[#941932]">
+                            About Excellent Coaching Classes, Dharwad
+                        </p>
+                        <h2
                             className="max-w-2xl mb-4 text-4xl font-semibold tracking-tight leading-none md:text-4xl xl:text-4xl mt-8 text-black"
                             style={{ lineHeight: "1.2" }}
                         >
                             Simplify Learning, Amplify Fun: Join the Excellent Group of
                             Institutions!
-                        </h1>
+                        </h2>
                         <br />
                         <br />
                         <p className="max-w-2xl mb-6 lg:mb-8 md:text-lg lg:text-xl text-gray-700">
@@ -54,3 +57,4 @@ export default function AboutSection() {
         </section>
     )
 }
+

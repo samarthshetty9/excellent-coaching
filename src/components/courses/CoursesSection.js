@@ -89,9 +89,9 @@ export default function CoursesSection() {
                     </h2>
                     <div className="flex justify-center items-center gap-4 mb-4">
                         {/* <img src="/assets/bg3.png" className="w-16 h-16 hidden sm:block" alt="" /> */}
-                        <h1 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                            Explore our Popular Courses
-                        </h1>
+                        <p className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                            Courses and batches for Sainik School and Navodaya coaching in Dharwad
+                        </p>
                     </div>
                     <p className="mt-6 text-lg leading-8 text-gray-600">
                         At Excellent Coaching Classes, we're dedicated to empowering students with the knowledge and skills they need to excel in their academic and professional endeavors.
@@ -175,3 +175,4 @@ export default function CoursesSection() {
         </div>
     )
 }
+

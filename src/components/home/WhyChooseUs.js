@@ -22,8 +22,8 @@ const features = [
 export default function WhyChooseUs() {
     return (
         <div className="bg-white py-12 sm:py-16 overflow-hidden">
-            <div className="mx-auto max-w-7xl px-6 lg:px-8">
-                <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+            <div className="mx-auto max-w-5xl px-6 lg:px-8">
+                <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
 
                     {/* LEFT: Image Composition */}
                     <motion.div
@@ -49,13 +49,7 @@ export default function WhyChooseUs() {
                     </motion.div>
 
                     {/* RIGHT: Text Content */}
-                    <motion.div
-                        initial={{ opacity: 0, x: 50 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        className="w-full lg:w-1/2"
-                    >
+                    <div className="w-full lg:w-1/2">
                         <h4 className="text-[#941932] font-bold text-sm uppercase tracking-wide mb-2">
                             Explore Excellent Academy
                         </h4>
@@ -67,18 +61,15 @@ export default function WhyChooseUs() {
                             Only Institution to send highest number of students to sainik school since 20 years
                         </p>
 
-                        <ul className="space-y-4 mb-10">
+                        <ul className="mb-10 space-y-3 rounded-xl border border-gray-200 bg-[#FBF7F0] p-6">
                             {features.map((item, index) => (
-                                <motion.li
+                                <li
                                     key={index}
-                                    initial={{ opacity: 0, x: 20 }}
-                                    whileInView={{ opacity: 1, x: 0 }}
-                                    transition={{ delay: 0.2 + (index * 0.1) }}
                                     className="flex items-center gap-3"
                                 >
-                                    <div className="w-2 h-2 rounded-full bg-black"></div>
-                                    <span className="text-base font-bold text-gray-900">{item}</span>
-                                </motion.li>
+                                    <CheckBadgeIcon className="h-5 w-5 shrink-0 text-[#941932]" />
+                                    <span className="text-base font-semibold text-gray-900">{item}</span>
+                                </li>
                             ))}
                         </ul>
 
@@ -92,7 +83,7 @@ export default function WhyChooseUs() {
                             Our Brochure
                         </motion.a>
 
-                    </motion.div>
+                    </div>
 
                 </div>
             </div>
